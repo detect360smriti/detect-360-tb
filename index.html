@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detect 360° | AI-Based TB Screening & Research System</title>
+<style>
+:root{--navy:#102a43;--blue:#176b87;--teal:#18a6a6;--mint:#e9f8f6;--gold:#f4b942;--ink:#243b53;--muted:#627d98;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f4f8fb;line-height:1.6}
+header{background:linear-gradient(120deg,#102a43,#176b87 65%,#18a6a6);color:white;padding:22px 7% 58px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.2rem;letter-spacing:.5px}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:.92rem}
+.hero{max-width:1050px;margin:60px auto 0;text-align:center}
+.kicker{display:inline-block;border:1px solid #ffffff70;border-radius:30px;padding:6px 15px;font-size:.82rem;letter-spacing:1px}
+h1{font-size:clamp(2.2rem,6vw,4.3rem);line-height:1.05;margin:20px 0 12px}
+.hero p{max-width:760px;margin:0 auto;color:#e6f5fa;font-size:1.1rem}
+.hero .sub{font-weight:700;color:#ffe3a1;margin-top:12px}
+main{max-width:1150px;margin:-28px auto 0;padding:0 22px 60px}
+.intro{background:white;border-radius:18px;padding:25px 28px;box-shadow:0 10px 30px #102a4314;margin-bottom:35px}
+.section-heading{text-align:center;margin:38px 0 22px}
+.section-heading h2{color:var(--navy);font-size:1.8rem;margin:0}
+.section-heading p{color:var(--muted);margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.tile{background:white;border:1px solid #dce8ef;border-radius:15px;min-height:160px;padding:20px 14px;text-align:center;cursor:pointer;box-shadow:0 5px 16px #102a4309;transition:.2s;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--navy)}
+.tile:hover,.tile:focus{transform:translateY(-5px);border-color:var(--teal);box-shadow:0 12px 24px #176b8722;outline:none}
+.num{font-size:.78rem;color:var(--teal);font-weight:800;letter-spacing:1px}
+.emoji{font-size:2rem;margin:8px 0}
+.tile strong{font-size:.96rem;line-height:1.25}
+.hint{text-align:center;color:var(--muted);font-size:.9rem;margin:16px 0 40px}
+.content-section{background:white;border-radius:16px;padding:25px 28px;margin:18px 0;box-shadow:0 5px 18px #102a430a;border-left:5px solid var(--teal);scroll-margin-top:20px}
+.content-section h2{margin:0 0 10px;color:var(--navy)}
+.content-section h2 span{color:var(--teal);font-size:.9rem;margin-right:8px}
+.content-section ul{padding-left:22px}
+.note{background:var(--mint);border-radius:10px;padding:13px 16px;margin-top:14px}
+footer{text-align:center;background:var(--navy);color:#d9eaf2;padding:25px 15px}
+.back{display:inline-block;margin-top:12px;color:var(--blue);font-weight:700;text-decoration:none}
+
+/* Doctor Consultant feature */
+.consultant-wrap{display:flex;justify-content:center;margin:8px 0 42px}
+.consultant-btn{position:relative;display:flex;align-items:center;gap:14px;max-width:520px;width:100%;padding:17px 22px;border:0;border-radius:16px;background:linear-gradient(120deg,#f4b942,#f08a24);color:#102a43;font-weight:800;font-size:1.05rem;text-decoration:none;box-shadow:0 8px 22px #102a4320;animation:consultPulse 1.5s infinite}
+.consultant-btn:hover,.consultant-btn:focus{transform:translateY(-2px);outline:3px solid #18a6a6;outline-offset:3px}
+.consultant-triangle{width:0;height:0;border-top:15px solid transparent;border-bottom:15px solid transparent;border-left:25px solid #102a43;flex:none}
+@keyframes consultPulse{0%,100%{box-shadow:0 0 0 0 #f4b94299,0 8px 22px #102a4320}50%{box-shadow:0 0 0 10px #f4b94200,0 8px 26px #102a4330}}
+.consultant-btn .btn-small{display:block;font-size:.78rem;font-weight:600;margin-top:3px}
+.pdf-actions{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.pdf-link{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:10px 16px;border-radius:9px;font-weight:700}
+.pdf-frame{width:100%;height:720px;border:1px solid #dce8ef;border-radius:12px;background:#f4f8fb}
+.credit{margin-top:12px;color:#d9eaf2;font-weight:700;letter-spacing:.3px}
+@media(max-width:560px){.pdf-frame{height:560px}.consultant-btn{font-size:.95rem;padding:15px}}
+
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){header{padding:18px 5% 50px}nav a{margin:0 10px 0 0}.hero{margin-top:42px}.grid{grid-template-columns:repeat(2,1fr)}.tile{min-height:145px}.intro,.content-section{padding:20px}}
+</style>
+</head>
+<body>
+<header id="top">
+<nav><div class="brand">🩺 DETECT 360°</div><div><a href="#home">Home</a><a href="#topics">Project Topics</a><a href="#references">References</a></div></nav>
+<div class="hero" id="home">
+<div class="kicker">HEALTH • HYGIENE • SANITATION</div>
+<h1>DETECT 360°</h1>
+<p>AI-Based Tuberculosis Screening and Research System</p>
+<p class="sub">“Early awareness. Responsible screening. Healthier communities.”</p>
+</div>
+</header>
+<main>
+<div class="intro">
+<h2>Welcome to our project</h2>
+<p><strong>Detect 360°</strong> is an educational concept that explains how artificial intelligence may support tuberculosis (TB) screening and research. It brings together health awareness, hygiene, sanitation, medical testing and responsible use of AI.</p>
+<p><strong>Important:</strong> This project is for learning and awareness. It is not a medical device and cannot diagnose TB. Anyone with possible TB symptoms should contact a qualified healthcare professional and follow the advice of a health facility.</p>
+</div>
+<div class="section-heading" id="topics"><h2>Explore Our Project</h2><p>Click any square box to open that topic.</p></div>
+<div class="grid">
+<button class="tile" onclick="go('tb')"><span class="num">01</span><span class="emoji">🫁</span><strong>About Tuberculosis (TB)</strong></button>
+<button class="tile" onclick="go('intro')"><span class="num">02</span><span class="emoji">💡</span><strong>Our Project Introduction</strong></button>
+<button class="tile" onclick="go('components')"><span class="num">03</span><span class="emoji">⚙️</span><strong>Components Used</strong></button>
+<button class="tile" onclick="go('testing')"><span class="num">04</span><span class="emoji">🧪</span><strong>Testing Methods</strong></button>
+<button class="tile" onclick="go('ai')"><span class="num">05</span><span class="emoji">🤖</span><strong>AI Technology</strong></button>
+<button class="tile" onclick="go('working')"><span class="num">06</span><span class="emoji">🔄</span><strong>Working Process</strong></button>
+<button class="tile" onclick="go('innovation')"><span class="num">07</span><span class="emoji">🚀</span><strong>Innovation and Advantages</strong></button>
+<button class="tile" onclick="go('prevention')"><span class="num">08</span><span class="emoji">🧼</span><strong>Prevention and Awareness</strong></button>
+<button class="tile" onclick="go('research')"><span class="num">09</span><span class="emoji">📚</span><strong>Research and References</strong></button>
+<button class="tile" onclick="go('future')"><span class="num">10</span><span class="emoji">🌍</span><strong>Future Scope</strong></button>
+</div>
+<p class="hint">Tip: Select a topic above. Use “Back to top” at the end of each topic to return to the home page.</p>
+<div class="consultant-wrap">
+  <button class="consultant-btn" type="button" onclick="go('doctor-consultant')" aria-label="Open Doctor Consultant page">
+    <span class="consultant-triangle" aria-hidden="true"></span>
+    <span>DOCTOR CONSULTANT<span class="btn-small">Click to view medical consultation PDF</span></span>
+  </button>
+</div>
+
+<section class="content-section" id="tb"><h2><span>01</span> About Tuberculosis (TB)</h2>
+<p>Tuberculosis is an infectious disease caused by bacteria called <em>Mycobacterium tuberculosis</em>. It most often affects the lungs, but it can affect other parts of the body too. TB spreads through the air when a person with infectious TB of the lungs coughs, sneezes or spits.</p>
+<ul><li>Common symptoms can include a cough lasting several weeks, fever, night sweats, weight loss, tiredness and sometimes blood in sputum.</li><li>TB is preventable and curable with appropriate medical care and a complete course of prescribed treatment.</li><li>Only a healthcare professional can assess symptoms and arrange suitable tests.</li></ul><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="intro"><h2><span>02</span> Our Project Introduction</h2>
+<p>Detect 360° is a proposed AI-assisted learning and research model. Its aim is to demonstrate how digital tools could help organize screening information, support trained health workers and spread awareness about TB.</p>
+<ul><li>Promote early medical consultation.</li><li>Explain how approved medical tests and AI research can work together.</li><li>Encourage privacy, fairness and human supervision in healthcare technology.</li></ul><div class="note"><strong>Project objective:</strong> To understand the possible role of AI in supporting—not replacing—professional TB screening.</div><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="components"><h2><span>03</span> Components Used</h2>
+<ul><li><strong>Computer or laptop:</strong> displays project information and sample results.</li><li><strong>Sample dataset:</strong> properly sourced, de-identified educational data, if used.</li><li><strong>AI software:</strong> a research model for learning about image or data pattern analysis.</li><li><strong>User interface:</strong> allows a user to explore information and view explanations.</li><li><strong>Internet connection:</strong> used to access trusted public-health resources.</li></ul>
+<p>For a school demonstration, use sample or simulated data only. Do not upload real patient reports or personal health information.</p><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="testing"><h2><span>04</span> Testing Methods</h2>
+<p>TB testing is selected by trained healthcare professionals according to a person's symptoms, history and local guidelines. Examples include:</p>
+<ul><li><strong>Sputum tests:</strong> laboratory tests such as rapid molecular tests can detect TB bacteria or their genetic material.</li><li><strong>Chest X-ray:</strong> can show lung changes that may be associated with TB, but an X-ray alone cannot confirm TB.</li><li><strong>Culture:</strong> a laboratory method that grows bacteria and may take longer.</li><li><strong>TB infection tests:</strong> skin tests or blood tests may help identify TB infection; they do not by themselves confirm active TB disease.</li></ul><div class="note">AI analysis of a chest X-ray is only a screening aid where approved and clinically supervised. It is not a replacement for diagnostic testing.</div><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="ai"><h2><span>05</span> AI Technology</h2>
+<p>Artificial intelligence (AI) is a field of computing in which systems learn patterns from data. In medical research, carefully validated AI models may help trained professionals review images or prioritize cases for further assessment.</p>
+<ul><li><strong>Machine learning:</strong> learns patterns from examples.</li><li><strong>Computer vision:</strong> analyzes visual information such as medical images.</li><li><strong>Model validation:</strong> checks performance on separate data before any real-world use.</li><li><strong>Human supervision:</strong> a qualified clinician interprets findings and decides next steps.</li></ul><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="working"><h2><span>06</span> Working Process</h2>
+<ol><li>Learn about TB symptoms, prevention and approved testing.</li><li>Use a trusted, de-identified educational dataset or simulated examples.</li><li>Demonstrate how an AI model may examine patterns in the sample data.</li><li>Display an educational output, such as “needs further professional assessment”.</li><li>Explain that a health professional must review the case and arrange confirmatory tests.</li><li>Protect privacy and never present the demonstration as a diagnosis.</li></ol><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="innovation"><h2><span>07</span> Innovation and Advantages</h2>
+<ul><li>Combines TB awareness, digital learning and AI concepts in one project.</li><li>Shows how technology may support faster review and research when properly validated.</li><li>Encourages responsible data use, privacy and human decision-making.</li><li>Can be expanded into a multilingual awareness and learning platform.</li></ul><p><strong>Limitation:</strong> AI can make mistakes and may perform differently across populations, devices and settings. It must be evaluated carefully before clinical use.</p><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="prevention"><h2><span>08</span> Prevention and Awareness</h2>
+<ul><li>Seek medical advice for a persistent cough or other possible TB symptoms.</li><li>Keep indoor spaces well ventilated and practice cough etiquette.</li><li>Follow local public-health advice on testing, preventive treatment and BCG vaccination.</li><li>If diagnosed, take medicines exactly as prescribed and complete the full treatment course.</li><li>Support people affected by TB without stigma or discrimination.</li></ul><div class="note"><strong>Remember:</strong> TB is preventable and curable. Early care protects individuals, families and communities.</div><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="research"><h2><span>09</span> Research and References</h2>
+<p>Use reliable public-health sources while preparing the project. Suggested references:</p>
+<ul><li>World Health Organization (WHO) — Tuberculosis fact sheet: <a href="https://www.who.int/news-room/fact-sheets/detail/tuberculosis" target="_blank" rel="noopener">who.int</a></li><li>WHO — Global tuberculosis reports and technical guidance: <a href="https://www.who.int/teams/global-tuberculosis-programme" target="_blank" rel="noopener">WHO Global TB Programme</a></li><li>India Central TB Division — National TB Elimination Programme: <a href="https://tbcindia.mohfw.gov.in/" target="_blank" rel="noopener">tbcindia.mohfw.gov.in</a></li></ul>
+<p><strong>Research note:</strong> Add the date you accessed each source and mention any dataset or software actually used in your demonstration.</p><a class="back" href="#top">↑ Back to top</a></section>
+
+<section class="content-section" id="future"><h2><span>10</span> Future Scope</h2>
+<ul><li>Develop a prototype with an approved, well-documented dataset.</li><li>Evaluate accuracy, sensitivity, specificity and performance across different groups.</li><li>Add local-language education and accessibility features.</li><li>Explore secure links with health systems only with proper authorization and privacy safeguards.</li><li>Conduct clinical validation and obtain required regulatory approvals before any medical use.</li></ul><p>In the future, responsible AI may support public-health teams, but trained professionals and proven diagnostic tests will remain essential.</p><a class="back" href="#top">↑ Back to top</a></section>
+<section class="content-section" id="doctor-consultant">
+<h2><span>✚</span> Doctor Consultant</h2>
+<p>This page contains the medical consultation reference shared for the DETECT 360° educational project. It provides background information to support learning about tuberculosis and screening methods.</p>
+<div class="note"><strong>Important:</strong> This consultation document is for educational reference only. It does not replace an individual medical consultation, diagnosis or treatment advice.</div>
+<div class="pdf-actions"><a class="pdf-link" href="doctor-consultation.pdf" target="_blank" rel="noopener">Open Consultation PDF ↗</a><a class="back" href="#topics">↑ Back to project topics</a></div>
+<iframe class="pdf-frame" src="doctor-consultation.pdf" title="Doctor consultation PDF" loading="lazy"></iframe>
+</section>
+</main>
+<footer><strong>DETECT 360°</strong><br>Health • Hygiene • Sanitation<br><small>Educational school project | AI supports learning and research; it does not diagnose TB.</small><div class="credit">Made by Smriti Chaubey</div></footer>
+<script>
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});}
+</script>
+</body>
+</html>
